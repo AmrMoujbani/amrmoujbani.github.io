@@ -199,7 +199,7 @@ export const projects = [
 export const skills = [
   {
     category: 'Languages',
-    items: ['Go (2 years in production)', 'Java', 'SQL', 'Groovy'],
+    items: ['Go / Golang (2 years in production)', 'Java', 'SQL', 'Groovy'],
   },
   {
     category: 'Database & Caching',

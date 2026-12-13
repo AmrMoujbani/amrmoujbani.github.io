@@ -12,20 +12,20 @@ export default function Hero() {
             Hello, I'm
           </p>
 
-          <h4 className="font-display leading-none mb-4 animate-fade-up opacity-0-init"
+          <h1 className="font-display leading-none mb-4 animate-fade-up opacity-0-init"
             style={{ animationDelay: '100ms', animationFillMode: 'forwards' }}>
             <span className="block text-5xl md:text-6xl font-extrabold gradient-name">
               Amr Moujbani
             </span>
-          </h4>
+          </h1>
 
           <p className="text-xl md:text-2xl text-zinc-500 dark:text-zinc-400 font-light max-w-xl mt-6 mb-10 animate-fade-up opacity-0-init"
             style={{ animationDelay: '200ms', animationFillMode: 'forwards' }}>
-            Senior Backend Engineer in{' '}
-            <span className="text-zinc-900 dark:text-white font-medium">Go and Java</span>,{' '}
-            focused on{' '}
-            <span className="text-zinc-900 dark:text-white font-medium">distributed systems</span>{' '}
-            and high-impact performance optimisation.
+            Senior <span className="text-zinc-900 dark:text-white font-medium">Go and Java developer</span>{' '}
+            for <span className="text-zinc-900 dark:text-white font-medium">fund distribution</span>{' '}
+            and fintech platforms, focused on{' '}
+            <span className="text-zinc-900 dark:text-white font-medium">microservices, distributed systems</span>{' '}
+            and backend performance optimisation.
           </p>
 
           <div className="flex flex-wrap gap-4 animate-fade-up opacity-0-init"

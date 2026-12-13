@@ -18,7 +18,7 @@ export default function About() {
             <span className="text-sm text-amber-500 dark:text-amber-400 font-mono">Luxembourg 🇱🇺</span>
           </p>
           <div className="space-y-4 text-zinc-600 dark:text-zinc-400 leading-relaxed">
-            <p>Senior Backend Engineer with 7+ years across fintech and enterprise platforms. Production experience in Go and Java, with expertise in microservices, Kafka, distributed systems, and performance engineering.</p>
+            <p>Senior Go and Java backend engineer with 7+ years across fintech and enterprise platforms. Production experience includes Go, Java, microservices, Kafka, distributed systems, fund distribution, Vestima integration and performance engineering.</p>
             <p>I profile before optimising and fix the root cause — bounded concurrency, batched I/O, distributed locking, caching, or data structures that should change. I also own work from analysis and design through deployment, incident response, and go-live.</p>
             <p>Currently at <span className="text-zinc-900 dark:text-white font-medium">Clearstream (Deutsche Börse Group)</span>, building Go and Java microservices for a cloud-native fund distribution platform of about 20 microservices, with a 4-engineer backend team.</p>
           </div>
