@@ -1,23 +1,24 @@
 import { useState, useEffect } from 'react'
 
 export function useDarkMode() {
-  const [dark, setDark] = useState(() => {
-    if (typeof window === 'undefined') return false
+  const [dark, setDark] = useState(false)
+  const [ready, setReady] = useState(false)
+
+  useEffect(() => {
     const stored = localStorage.getItem('theme')
-    if (stored) return stored === 'dark'
-    return window.matchMedia('(prefers-color-scheme: dark)').matches
-  })
+    setDark(stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches)
+    setReady(true)
+  }, [])
 
   useEffect(() => {
     const root = document.documentElement
     if (dark) {
       root.classList.add('dark')
-      localStorage.setItem('theme', 'dark')
     } else {
       root.classList.remove('dark')
-      localStorage.setItem('theme', 'light')
     }
-  }, [dark])
+    if (ready) localStorage.setItem('theme', dark ? 'dark' : 'light')
+  }, [dark, ready])
 
   return [dark, setDark]
 }

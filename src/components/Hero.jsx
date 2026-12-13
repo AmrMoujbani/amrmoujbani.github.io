@@ -21,11 +21,9 @@ export default function Hero() {
 
           <p className="text-xl md:text-2xl text-zinc-500 dark:text-zinc-400 font-light max-w-xl mt-6 mb-10 animate-fade-up opacity-0-init"
             style={{ animationDelay: '200ms', animationFillMode: 'forwards' }}>
-            Senior <span className="text-zinc-900 dark:text-white font-medium">Go and Java developer</span>{' '}
-            for <span className="text-zinc-900 dark:text-white font-medium">fund distribution</span>{' '}
-            and fintech platforms, focused on{' '}
-            <span className="text-zinc-900 dark:text-white font-medium">microservices, distributed systems</span>{' '}
-            and backend performance optimisation.
+            Senior <span className="text-zinc-900 dark:text-white font-medium">Go (Golang) Engineer</span>{' '}
+            and <span className="text-zinc-900 dark:text-white font-medium">Backend Software Engineer</span>{' '}
+            in Luxembourg, building Go and Java fintech microservices for fund distribution and distributed systems.
           </p>
 
           <div className="flex flex-wrap gap-4 animate-fade-up opacity-0-init"
