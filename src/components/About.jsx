@@ -14,11 +14,11 @@ export default function About() {
           </h2>
           <p className="font-semibold text-zinc-900 dark:text-white mb-6">
             Amr Moujbani<br />
-            <span className="text-sm text-zinc-500 dark:text-zinc-400 font-normal">Senior Backend Engineer focused on performance optimisation and distributed systems.</span><br />
+            <span className="text-sm text-zinc-500 dark:text-zinc-400 font-normal">Senior Go (Golang) Engineer and Backend Software Engineer focused on fintech, performance optimisation, and distributed systems.</span><br />
             <span className="text-sm text-amber-500 dark:text-amber-400 font-mono">Luxembourg 🇱🇺</span>
           </p>
           <div className="space-y-4 text-zinc-600 dark:text-zinc-400 leading-relaxed">
-            <p>Senior Go and Java backend engineer with 7+ years across fintech and enterprise platforms. Production experience includes Go, Java, microservices, Kafka, distributed systems, fund distribution, Vestima integration and performance engineering.</p>
+            <p>Senior backend software engineer with 7+ years across fintech and enterprise platforms, including production experience as a Go (Golang) engineer. Core experience includes Go, Java, microservices, Kafka, distributed systems, fund distribution, Vestima integration and performance engineering.</p>
             <p>I profile before optimising and fix the root cause — bounded concurrency, batched I/O, distributed locking, caching, or data structures that should change. I also own work from analysis and design through deployment, incident response, and go-live.</p>
             <p>Currently at <span className="text-zinc-900 dark:text-white font-medium">Clearstream (Deutsche Börse Group)</span>, building Go and Java microservices for a cloud-native fund distribution platform of about 20 microservices, with a 4-engineer backend team.</p>
           </div>
