@@ -10,7 +10,7 @@ export default function Navbar({ dark, setDark }) {
       setScrolled(window.scrollY > 20)
       
       // Determine active section
-      const sections = ['about', 'experience', 'skills', 'certifications', 'architectures', 'contact']
+      const sections = ['about', 'experience', 'skills', 'projects', 'certifications', 'contact']
       const scrollPosition = window.scrollY + 100 // Offset for navbar height
       
       let closestSection = ''
@@ -34,7 +34,7 @@ export default function Navbar({ dark, setDark }) {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  const links = ['About', 'Experience', 'Skills', 'Certifications', 'Architectures', 'Contact']
+  const links = ['About', 'Experience', 'Skills', 'Projects', 'Certifications', 'Contact']
 
   const DarkToggle = () => (
     <button onClick={() => setDark(!dark)}

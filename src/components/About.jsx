@@ -18,9 +18,9 @@ export default function About() {
             <span className="text-sm text-amber-500 dark:text-amber-400 font-mono">Luxembourg 🇱🇺</span>
           </p>
           <div className="space-y-4 text-zinc-600 dark:text-zinc-400 leading-relaxed">
-            <p>Senior Backend Engineer with 7+ years across fintech and enterprise platforms — strong in performance optimisation and distributed systems, with a hands-on track record in business analysis and full feature ownership.</p>
-            <p>I find out why systems are slow and fix it at the root — concurrency, batched I/O, distributed locking, and architecture that stays correct under load.</p>
-            <p>Currently at <span className="text-zinc-900 dark:text-white font-medium">Clearstream (Deutsche Börse Group)</span>, building microservices for a cloud-native fund distribution platform integrated with Clearstream's Vestima network (TA) .</p>
+            <p>Senior Backend Engineer with 7+ years across fintech and enterprise platforms. Production experience in Go and Java, with expertise in microservices, Kafka, distributed systems, and performance engineering.</p>
+            <p>I profile before optimising and fix the root cause — bounded concurrency, batched I/O, distributed locking, caching, or data structures that should change. I also own work from analysis and design through deployment, incident response, and go-live.</p>
+            <p>Currently at <span className="text-zinc-900 dark:text-white font-medium">Clearstream (Deutsche Börse Group)</span>, building Go and Java microservices for a cloud-native fund distribution platform of about 20 microservices, with a 4-engineer backend team.</p>
           </div>
         </div>
 
