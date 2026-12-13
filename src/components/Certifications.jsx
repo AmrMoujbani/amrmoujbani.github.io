@@ -8,7 +8,7 @@ export default function Certifications() {
     <section ref={ref} id="certifications" className="py-24 px-6 border-t border-zinc-200 dark:border-zinc-800/60">
       <div className="max-w-6xl mx-auto">
         <div className={`reveal ${inView ? 'visible' : ''}`}>
-          <p className="font-mono text-amber-500 dark:text-amber-400 text-sm mb-3">04. Certifications & Education</p>
+          <p className="font-mono text-amber-500 dark:text-amber-400 text-sm mb-3">05. Certifications & Education</p>
           <h2 className="font-display text-4xl font-bold text-zinc-900 dark:text-white mb-12">Credentials</h2>
         </div>
 

@@ -12,19 +12,20 @@ export default function Hero() {
             Hello, I'm
           </p>
 
-          <h4 className="font-display leading-none mb-4 animate-fade-up opacity-0-init"
+          <h1 className="font-display leading-none mb-4 animate-fade-up opacity-0-init"
             style={{ animationDelay: '100ms', animationFillMode: 'forwards' }}>
             <span className="block text-5xl md:text-6xl font-extrabold gradient-name">
               Amr Moujbani
             </span>
-          </h4>
+          </h1>
 
           <p className="text-xl md:text-2xl text-zinc-500 dark:text-zinc-400 font-light max-w-xl mt-6 mb-10 animate-fade-up opacity-0-init"
             style={{ animationDelay: '200ms', animationFillMode: 'forwards' }}>
-            Senior Software Engineer focused on{' '}
-            <span className="text-zinc-900 dark:text-white font-medium">performance optimisation</span>{' '}
-            and{' '}
-            <span className="text-zinc-900 dark:text-white font-medium">distributed systems</span>.
+            Senior <span className="text-zinc-900 dark:text-white font-medium">Go and Java developer</span>{' '}
+            for <span className="text-zinc-900 dark:text-white font-medium">fund distribution</span>{' '}
+            and fintech platforms, focused on{' '}
+            <span className="text-zinc-900 dark:text-white font-medium">microservices, distributed systems</span>{' '}
+            and backend performance optimisation.
           </p>
 
           <div className="flex flex-wrap gap-4 animate-fade-up opacity-0-init"
@@ -58,7 +59,7 @@ export default function Hero() {
           style={{ animationDelay: '500ms', animationFillMode: 'forwards' }}>
           <div className="relative">
             <div className="absolute inset-0 bg-gradient-to-r from-amber-400 to-rose-500 rounded-lg blur-xl opacity-30 animate-pulse"></div>
-            <img src="/me.png" alt="Amr Moujbani" className="relative w-64 h-80 md:w-80 md:h-96 rounded-lg border-4 border-zinc-50 dark:border-zinc-900 shadow-2xl object-cover" />
+            <img src="/me.jpeg" alt="Amr Moujbani" className="relative w-64 h-80 md:w-80 md:h-96 rounded-lg border-4 border-zinc-50 dark:border-zinc-900 shadow-2xl object-cover" />
           </div>
         </div>
       </div>

@@ -5,7 +5,7 @@ export default function Projects({ dark }) {
   return (
     <section id="projects" className="py-24 px-6 border-t border-zinc-200 dark:border-zinc-800">
       <div className="max-w-6xl mx-auto">
-        <p className="font-mono text-blue-500 text-sm mb-3">03. Projects</p>
+        <p className="font-mono text-amber-500 dark:text-amber-400 text-sm mb-3">04. Projects</p>
         <h2 className="font-display text-4xl font-bold text-zinc-900 dark:text-white mb-3">
           Things I've built
         </h2>

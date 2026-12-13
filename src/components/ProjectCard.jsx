@@ -5,12 +5,12 @@ export default function ProjectCard({ project, dark }) {
   const [open, setOpen] = useState(false)
 
   return (
-    <div className="border border-zinc-200 dark:border-zinc-800 rounded-2xl overflow-hidden hover:border-blue-500/50 dark:hover:border-blue-500/50 transition-all duration-300">
+    <div className="border border-zinc-200 dark:border-zinc-800 rounded-2xl overflow-hidden hover:border-amber-400/50 dark:hover:border-amber-400/30 transition-all duration-300">
       {/* Card header */}
       <div className="p-6">
         <div className="flex items-start justify-between gap-4 mb-3">
           <div>
-            <p className="text-xs font-mono text-blue-500 mb-1">{project.company}</p>
+            <p className="text-xs font-mono text-amber-500 dark:text-amber-400 mb-1">{project.company}</p>
             <h3 className="font-display font-bold text-lg text-zinc-900 dark:text-white leading-snug">
               {project.title}
             </h3>
@@ -27,7 +27,7 @@ export default function ProjectCard({ project, dark }) {
         {/* Highlights */}
         <div className="flex flex-wrap gap-2 mb-4">
           {project.highlights.map(h => (
-            <span key={h} className="text-xs px-2.5 py-1 bg-blue-50 dark:bg-blue-950 text-blue-600 dark:text-blue-400 rounded-full font-medium">
+            <span key={h} className="text-xs px-2.5 py-1 bg-amber-50 dark:bg-amber-950/30 text-amber-600 dark:text-amber-400 rounded-full font-medium">
               {h}
             </span>
           ))}
@@ -45,7 +45,7 @@ export default function ProjectCard({ project, dark }) {
         {/* Toggle diagram */}
         <button
           onClick={() => setOpen(!open)}
-          className="flex items-center gap-2 text-sm font-medium text-zinc-500 dark:text-zinc-400 hover:text-blue-500 dark:hover:text-blue-400 transition-colors"
+          className="flex items-center gap-2 text-sm font-medium text-zinc-500 dark:text-zinc-400 hover:text-amber-500 dark:hover:text-amber-400 transition-colors"
         >
           <svg
             className={`w-4 h-4 transition-transform duration-300 ${open ? 'rotate-90' : ''}`}
